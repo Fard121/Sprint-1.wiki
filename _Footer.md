@@ -1,1 +1,0 @@
-![](https://sdu.itslearning.com/LearningToolElement/ViewLearningToolElement.aspx?LearningToolElementId=1142398)
